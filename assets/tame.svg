@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 188" role="img" aria-labelledby="title desc">
+  <title id="title">Mean capability retention on GLUE</title>
+  <desc id="desc">TAME retains 94.4% of the single-expert performance, 11.4 percentage points more than direct joint reading.</desc>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#23334a" font-size="21">
+    <text x="8" y="26" font-size="22" font-weight="bold">Mean capability retention on GLUE</text>
+    <text x="8" y="68">Direct joint reading</text>
+    <text x="388" y="68" text-anchor="end">83.0%</text>
+    <rect x="8" y="79" width="380" height="24" fill="#eef1f5"/>
+    <rect x="8" y="79" width="315.4" height="24" fill="#8fa5bc"/>
+    <g fill="#1864a8" font-weight="bold">
+      <text x="8" y="140">TAME</text>
+      <text x="388" y="140" text-anchor="end">94.4%</text>
+    </g>
+    <rect x="8" y="151" width="380" height="24" fill="#eef1f5"/>
+    <rect x="8" y="151" width="358.72" height="24" fill="#2277bd"/>
+  </g>
+</svg>

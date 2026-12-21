@@ -8,7 +8,7 @@ window.PROFILE = {
     "zh": "中国科学院自动化研究所"
   },
   "institutionUrl": "http://english.ia.cas.cn/",
-  "photo": "",
+  "photo": "assets/gyanchow.jpg",
   "role": {
     "en": "",
     "zh": ""
@@ -29,6 +29,50 @@ window.PROFILE = {
     "cv": ""
   },
   "news": [
+    {
+      "date": "2026.12",
+      "text": [
+        {
+          "text": "Our papers "
+        },
+        {
+          "text": "No Task Vector Is an Island",
+          "url": "https://openreview.net/forum?id=wBNqzHsvaM"
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "TAME",
+          "url": "https://openreview.net/forum?id=Zt9RZ9uTul"
+        },
+        {
+          "text": ", and "
+        },
+        {
+          "text": "GPS",
+          "url": "https://openreview.net/forum?id=nXsjEplCAo"
+        },
+        {
+          "text": " were accepted to ICLR 2027."
+        }
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": [
+        {
+          "text": "Our paper "
+        },
+        {
+          "text": "Teacher Should Think Ahead (AC-OPD)",
+          "url": "https://arxiv.org/abs/2609.22254"
+        },
+        {
+          "text": " was accepted to AAAI 2027."
+        }
+      ]
+    },
     {
       "date": "2026.09",
       "text": "Our work No Task Vector Is an Island on the composability of OPD task vectors is released.",
@@ -72,6 +116,127 @@ window.PROFILE = {
   ],
   "publications": [
     {
+      "title": "No Task Vector Is an Island: A Comprehensive Study on the Composability of Task Vectors from On-Policy Distillation",
+      "authors": [
+        "Jingang Zhou",
+        "Feiyu Han",
+        "Han Zhu",
+        "Yuyi Zhou",
+        "Ruiyang Zhang",
+        "Jian Xu",
+        "Sirui Gao",
+        "Qingpei Guo",
+        "Xu-Yao Zhang"
+      ],
+      "year": "2027",
+      "type": "accepted",
+      "venue": "ICLR",
+      "image": "assets/task-vectors.svg",
+      "imageAlt": "OPD task-vector composition results from Figure 1",
+      "url": "https://openreview.net/forum?id=wBNqzHsvaM",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=wBNqzHsvaM"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2609.39405"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2609.39405"
+        }
+      ]
+    },
+    {
+      "title": "Taming Attention to Compose Soft Prompt Experts",
+      "authors": [
+        "Han Zhu",
+        "Peipei Yang",
+        "Jingang Zhou",
+        "Peisong Wang",
+        "Xu-Yao Zhang"
+      ],
+      "year": "2027",
+      "type": "accepted",
+      "venue": "ICLR",
+      "image": "assets/tame.svg",
+      "imageAlt": "Mean capability retention on GLUE was 94.4% for TAME and 83.0% for direct joint reading.",
+      "url": "https://openreview.net/forum?id=Zt9RZ9uTul",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=Zt9RZ9uTul"
+        },
+        {
+          "label": "PDF",
+          "url": "https://openreview.net/pdf?id=Zt9RZ9uTul"
+        }
+      ]
+    },
+    {
+      "title": "GPS: Geometry-Guided Patch Synthesis for Aerial-Ground Person Re-Identification",
+      "authors": [
+        "Feiyu Han",
+        "Jingang Zhou",
+        "Lei Tan",
+        "Yukang Zhang",
+        "Jonathan Li",
+        "Hanzi Wang"
+      ],
+      "year": "2027",
+      "type": "accepted",
+      "venue": "ICLR",
+      "image": "assets/gps.png",
+      "imageAlt": "GPS training and inference pipeline from Figure 2 of the paper",
+      "url": "https://openreview.net/forum?id=nXsjEplCAo",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=nXsjEplCAo"
+        },
+        {
+          "label": "PDF",
+          "url": "https://openreview.net/pdf?id=nXsjEplCAo"
+        }
+      ]
+    },
+    {
+      "title": "Teacher Should Think Ahead: Adaptive Continuations for Reliable On-Policy Distillation",
+      "authors": [
+        "Jingang Zhou",
+        "Yuyi Zhou",
+        "Haiyang Guo",
+        "Xukai Wang",
+        "Shuai Feng",
+        "Sirui Gao",
+        "Jian Xu",
+        "Qingpei Guo",
+        "Xu-Yao Zhang"
+      ],
+      "year": "2027",
+      "type": "accepted",
+      "venue": "AAAI",
+      "image": "assets/ac-opd.png",
+      "imageAlt": "Overview of adaptive-continuations on-policy distillation",
+      "url": "https://arxiv.org/abs/2609.22254",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2609.22254"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2609.22254"
+        },
+        {
+          "label": "Project",
+          "url": "https://github.com/gyanchow/AC-OPD"
+        }
+      ]
+    },
+    {
       "title": "CAMFT: Conflict-Aware Mergeable Fine-Tuning for Large Language Models",
       "authors": [
         "Jingang Zhou",
@@ -98,66 +263,6 @@ window.PROFILE = {
         {
           "label": "Code (coming soon)",
           "url": "https://github.com/gyanchow/CAMFT-LLM"
-        }
-      ]
-    },
-    {
-      "title": "No Task Vector Is an Island: A Comprehensive Study on the Composability of Task Vectors from On-Policy Distillation",
-      "authors": [
-        "Jingang Zhou",
-        "Feiyu Han",
-        "Han Zhu",
-        "Yuyi Zhou",
-        "Ruiyang Zhang",
-        "Jian Xu",
-        "Sirui Gao",
-        "Qingpei Guo",
-        "Xu-Yao Zhang"
-      ],
-      "year": "2026",
-      "type": "preprint",
-      "venue": "arXiv preprint",
-      "image": "assets/task-vectors.svg",
-      "imageAlt": "OPD task-vector composition results from Figure 1",
-      "url": "https://arxiv.org/abs/2609.39405",
-      "links": [
-        {
-          "label": "arXiv",
-          "url": "https://arxiv.org/abs/2609.39405"
-        },
-        {
-          "label": "PDF",
-          "url": "https://arxiv.org/pdf/2609.39405"
-        }
-      ]
-    },
-    {
-      "title": "Teacher Should Think Ahead: Adaptive Continuations for Reliable On-Policy Distillation",
-      "authors": [
-        "Jingang Zhou",
-        "Yuyi Zhou",
-        "Haiyang Guo",
-        "Xukai Wang",
-        "Shuai Feng",
-        "Sirui Gao",
-        "Jian Xu",
-        "Qingpei Guo",
-        "Xu-Yao Zhang"
-      ],
-      "year": "2026",
-      "type": "preprint",
-      "venue": "arXiv preprint",
-      "image": "assets/ac-opd.png",
-      "imageAlt": "Overview of adaptive-continuations on-policy distillation",
-      "url": "https://arxiv.org/abs/2609.22254",
-      "links": [
-        {
-          "label": "arXiv",
-          "url": "https://arxiv.org/abs/2609.22254"
-        },
-        {
-          "label": "PDF",
-          "url": "https://arxiv.org/pdf/2609.22254"
         }
       ]
     },
@@ -282,8 +387,8 @@ window.PROFILE = {
     }
   ],
   "updated": {
-    "en": "October 2026",
-    "zh": "2026 年 10 月"
+    "en": "December 2026",
+    "zh": "2026 年 12 月"
   },
   "background": [
     {
