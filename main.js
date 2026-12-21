@@ -13,9 +13,17 @@
   const link = (href,label) => safeUrl(href) ? `<a href="${e(safeUrl(href))}">${label}</a>` : label;
   const inline = value => Array.isArray(value) ? value.map(part => link(part.url,e(text(part.text)))).join('') : e(text(value));
   function section(title,content) { return `<section><table class="section-table" role="presentation"><tbody><tr><td class="section-cell"><h2>${e(title)}</h2>${content}</td></tr></tbody></table></section>`; }
+  function authorPosition(paper) {
+    const index = paper.authors.findIndex(author => author.replace(/\*/g, '') === p.name);
+    return index < 0 ? Infinity : index;
+  }
+  function comparePapers(a, b) {
+    return authorPosition(a) - authorPosition(b) ||
+      String(b.date || b.year).localeCompare(String(a.date || a.year));
+  }
   function paperSection(title,papers,id,expanded) {
     if (!papers.length) return '';
-    const rows = papers.map(paper => `<tr class="paper-row"><td class="paper-figure">${paper.image ? link(paper.url,`<img src="${e(safeUrl(paper.image))}" alt="${e(text(paper.imageAlt) || text(paper.title))}" loading="lazy">`) : ''}</td><td class="paper-content"><span class="papertitle">${e(text(paper.title))}</span><br>${paper.authors.map(author => author.replace(/\*/g,'') === p.name ? `<strong>${e(author)}</strong>` : e(author)).join(', ')}<br><em>${e(text(paper.venue))}</em>, ${e(paper.year)}<br>${(paper.links || []).map(resource => link(resource.url,e(resource.label))).join(' / ')}</td></tr>`).join('');
+    const rows = papers.slice().sort(comparePapers).map(paper => `<tr class="paper-row"><td class="paper-figure">${paper.image ? link(paper.url,`<img src="${e(safeUrl(paper.image))}" alt="${e(text(paper.imageAlt) || text(paper.title))}" loading="lazy">`) : ''}</td><td class="paper-content"><span class="papertitle">${e(text(paper.title))}</span><br>${paper.authors.map(author => author.replace(/\*/g,'') === p.name ? `<strong>${e(author)}</strong>` : e(author)).join(', ')}<br><em>${e(text(paper.venue))}</em>, ${e(paper.year)}<br>${(paper.links || []).map(resource => link(resource.url,e(resource.label))).join(' / ')}</td></tr>`).join('');
     return `<section aria-labelledby="${id}-heading"><table class="section-table" role="presentation"><tbody><tr><td class="section-cell"><div class="section-heading"><h2 id="${id}-heading">${e(title)}</h2><button class="section-toggle" type="button" data-target="${id}" data-label="${e(title)}" aria-controls="${id}" aria-expanded="${expanded}" aria-label="${expanded ? 'Collapse' : 'Expand'} ${e(title)}"><span class="toggle-chevron" aria-hidden="true"></span></button></div>${papers.some(paper => paper.authors.some(author => author.includes('*'))) ? '<p>* indicates equal contribution</p>' : ''}</td></tr></tbody></table><table id="${id}" class="publication-list" role="presentation" ${expanded ? '' : 'hidden'}><tbody>${rows}</tbody></table></section>`;
   }
   const socials = [[p.links.email ? 'mailto:'+p.links.email : '','Email'],[p.links.scholar,'Google Scholar'],[p.links.github,'GitHub'],[p.links.cv,'CV']].filter(([href]) => safeUrl(href)).map(([href,label]) => link(href,label));

@@ -1,4 +1,4 @@
-// Personal data. Sources and verification notes: ../SOURCES.txt
+// For each paper, date is the acceptance month or preprint release month (YYYY-MM).
 window.PROFILE = {
   "name": "Jingang Zhou",
   "chineseName": "",
@@ -43,15 +43,15 @@ window.PROFILE = {
           "text": ", "
         },
         {
-          "text": "TAME",
-          "url": "https://openreview.net/forum?id=Zt9RZ9uTul"
+          "text": "GPS",
+          "url": "https://openreview.net/forum?id=nXsjEplCAo"
         },
         {
           "text": ", and "
         },
         {
-          "text": "GPS",
-          "url": "https://openreview.net/forum?id=nXsjEplCAo"
+          "text": "TAME",
+          "url": "https://openreview.net/forum?id=Zt9RZ9uTul"
         },
         {
           "text": " were accepted to ICLR 2027!\u00a0🎉"
@@ -129,6 +129,7 @@ window.PROFILE = {
         "Xu-Yao Zhang"
       ],
       "year": "2027",
+      "date": "2026-12",
       "type": "accepted",
       "venue": "ICLR",
       "image": "assets/task-vectors.svg",
@@ -150,59 +151,6 @@ window.PROFILE = {
       ]
     },
     {
-      "title": "Taming Attention to Compose Soft Prompt Experts",
-      "authors": [
-        "Han Zhu",
-        "Peipei Yang",
-        "Jingang Zhou",
-        "Peisong Wang",
-        "Xu-Yao Zhang"
-      ],
-      "year": "2027",
-      "type": "accepted",
-      "venue": "ICLR",
-      "image": "assets/tame.svg",
-      "imageAlt": "Mean capability retention on GLUE was 94.4% for TAME and 83.0% for direct joint reading.",
-      "url": "https://openreview.net/forum?id=Zt9RZ9uTul",
-      "links": [
-        {
-          "label": "OpenReview",
-          "url": "https://openreview.net/forum?id=Zt9RZ9uTul"
-        },
-        {
-          "label": "PDF",
-          "url": "https://openreview.net/pdf?id=Zt9RZ9uTul"
-        }
-      ]
-    },
-    {
-      "title": "GPS: Geometry-Guided Patch Synthesis for Aerial-Ground Person Re-Identification",
-      "authors": [
-        "Feiyu Han",
-        "Jingang Zhou",
-        "Lei Tan",
-        "Yukang Zhang",
-        "Jonathan Li",
-        "Hanzi Wang"
-      ],
-      "year": "2027",
-      "type": "accepted",
-      "venue": "ICLR",
-      "image": "assets/gps.png",
-      "imageAlt": "GPS training and inference pipeline from Figure 2 of the paper",
-      "url": "https://openreview.net/forum?id=nXsjEplCAo",
-      "links": [
-        {
-          "label": "OpenReview",
-          "url": "https://openreview.net/forum?id=nXsjEplCAo"
-        },
-        {
-          "label": "PDF",
-          "url": "https://openreview.net/pdf?id=nXsjEplCAo"
-        }
-      ]
-    },
-    {
       "title": "Teacher Should Think Ahead: Adaptive Continuations for Reliable On-Policy Distillation",
       "authors": [
         "Jingang Zhou",
@@ -216,6 +164,7 @@ window.PROFILE = {
         "Xu-Yao Zhang"
       ],
       "year": "2027",
+      "date": "2026-11",
       "type": "accepted",
       "venue": "AAAI",
       "image": "assets/ac-opd.png",
@@ -246,6 +195,7 @@ window.PROFILE = {
         "Xu-Yao Zhang"
       ],
       "year": "2026",
+      "date": "2026-08",
       "type": "published",
       "venue": "EMNLP",
       "image": "assets/camft.jpg",
@@ -267,6 +217,61 @@ window.PROFILE = {
       ]
     },
     {
+      "title": "GPS: Geometry-Guided Patch Synthesis for Aerial-Ground Person Re-Identification",
+      "authors": [
+        "Feiyu Han",
+        "Jingang Zhou",
+        "Lei Tan",
+        "Yukang Zhang",
+        "Jonathan Li",
+        "Hanzi Wang"
+      ],
+      "year": "2027",
+      "date": "2026-12",
+      "type": "accepted",
+      "venue": "ICLR",
+      "image": "assets/gps.png",
+      "imageAlt": "GPS training and inference pipeline from Figure 2 of the paper",
+      "url": "https://openreview.net/forum?id=nXsjEplCAo",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=nXsjEplCAo"
+        },
+        {
+          "label": "PDF",
+          "url": "https://openreview.net/pdf?id=nXsjEplCAo"
+        }
+      ]
+    },
+    {
+      "title": "Taming Attention to Compose Soft Prompt Experts",
+      "authors": [
+        "Han Zhu",
+        "Peipei Yang",
+        "Jingang Zhou",
+        "Peisong Wang",
+        "Xu-Yao Zhang"
+      ],
+      "year": "2027",
+      "date": "2026-12",
+      "type": "accepted",
+      "venue": "ICLR",
+      "image": "assets/tame.svg",
+      "imageAlt": "Mean capability retention on GLUE was 94.4% for TAME and 83.0% for direct joint reading.",
+      "url": "https://openreview.net/forum?id=Zt9RZ9uTul",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=Zt9RZ9uTul"
+        },
+        {
+          "label": "PDF",
+          "url": "https://openreview.net/pdf?id=Zt9RZ9uTul"
+        }
+      ]
+    },
+    {
       "title": "APTER: Adaptive Post-Training with Expert-Grounded Rubrics",
       "authors": [
         "Xukai Wang",
@@ -280,6 +285,7 @@ window.PROFILE = {
         "Xu-Yao Zhang"
       ],
       "year": "2026",
+      "date": "2026-08",
       "type": "preprint",
       "venue": "arXiv preprint",
       "image": "assets/apter.png",
@@ -317,6 +323,7 @@ window.PROFILE = {
         "Cheng-Lin Liu"
       ],
       "year": "2025",
+      "date": "2025-06",
       "type": "preprint",
       "venue": "arXiv preprint",
       "image": "assets/continual-learning.png",
