@@ -54,7 +54,7 @@ window.PROFILE = {
           "url": "https://openreview.net/forum?id=nXsjEplCAo"
         },
         {
-          "text": " were accepted to ICLR 2027."
+          "text": " were accepted to ICLR 2027!\u00a0🎉"
         }
       ]
     },
@@ -69,7 +69,7 @@ window.PROFILE = {
           "url": "https://arxiv.org/abs/2609.22254"
         },
         {
-          "text": " was accepted to AAAI 2027."
+          "text": " was accepted to AAAI 2027!\u00a0🎉"
         }
       ]
     },
@@ -91,11 +91,11 @@ window.PROFILE = {
     },
     {
       "date": "2026.08",
-      "text": "Our work CAMFT is accepted to EMNLP 2026.",
+      "text": "Our work CAMFT was accepted to EMNLP 2026!\u00a0🎉",
       "url": "https://github.com/gyanchow/CAMFT-LLM",
       "lead": "Our work ",
       "linkText": "CAMFT",
-      "tail": " is accepted to EMNLP 2026."
+      "tail": " was accepted to EMNLP 2026!\u00a0🎉"
     },
     {
       "date": "2026.08",
